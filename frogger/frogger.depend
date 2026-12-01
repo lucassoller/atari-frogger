@@ -49,3 +49,28 @@
 	<stdio.h>
 	"utilities.h"
 
+1796164668 source:c:\users\pichau\desktop\atari-frogger\frogger\arquivos.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"utilities.h"
+
+1796168535 c:\users\pichau\desktop\atari-frogger\frogger\utilities.h
+	<stdio.h>
+	<stdlib.h>
+	<conio2.h>
+	<windows.h>
+	<time.h>
+
+1796164668 source:c:\users\pichau\desktop\atari-frogger\frogger\main.c
+	<stdio.h>
+	<stdlib.h>
+	<conio2.h>
+	<windows.h>
+	<time.h>
+	"arquivos.h"
+
+1796164668 c:\users\pichau\desktop\atari-frogger\frogger\arquivos.h
+	<stdio.h>
+	"utilities.h"
+

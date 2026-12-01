@@ -65,7 +65,7 @@
 
 // velocidades minimas e maximas das pistas
 #define VELOCIDADE_MIN_F1 1
-#define VELOCIDADE_MAX_F1 2
+#define VELOCIDADE_MAX_F1 1
 
 // coordenadas das duas pistas
 #define Y_PISTA1 5

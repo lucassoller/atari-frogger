@@ -2,9 +2,26 @@
 <CodeBlocks_layout_file>
 	<FileVersion major="1" minor="0" />
 	<ActiveTarget name="Debug" />
-	<File name="main.c" open="1" top="1" tabpos="1" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+	<File name="arquivos.c" open="1" top="0" tabpos="2" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
 		<Cursor>
-			<Cursor1 position="3922" topLine="65" />
+			<Cursor1 position="0" topLine="0" />
+		</Cursor>
+		<Folding>
+			<Collapse line="7" />
+			<Collapse line="29" />
+			<Collapse line="55" />
+			<Collapse line="76" />
+			<Collapse line="107" />
+		</Folding>
+	</File>
+	<File name="arquivos.h" open="1" top="0" tabpos="4" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="164" topLine="0" />
+		</Cursor>
+	</File>
+	<File name="main.c" open="1" top="0" tabpos="1" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="0" topLine="132" />
 		</Cursor>
 		<Folding>
 			<Collapse line="57" />
@@ -16,9 +33,6 @@
 			<Collapse line="250" />
 			<Collapse line="265" />
 			<Collapse line="277" />
-			<Collapse line="286" />
-			<Collapse line="318" />
-			<Collapse line="338" />
 			<Collapse line="365" />
 			<Collapse line="400" />
 			<Collapse line="600" />
@@ -54,26 +68,9 @@
 			<Collapse line="1410" />
 		</Folding>
 	</File>
-	<File name="arquivos.h" open="1" top="0" tabpos="4" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+	<File name="utilities.h" open="1" top="1" tabpos="3" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
 		<Cursor>
-			<Cursor1 position="164" topLine="0" />
+			<Cursor1 position="138" topLine="184" />
 		</Cursor>
-	</File>
-	<File name="utilities.h" open="1" top="0" tabpos="3" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
-		<Cursor>
-			<Cursor1 position="2024" topLine="88" />
-		</Cursor>
-	</File>
-	<File name="arquivos.c" open="1" top="0" tabpos="2" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
-		<Cursor>
-			<Cursor1 position="1693" topLine="9" />
-		</Cursor>
-		<Folding>
-			<Collapse line="7" />
-			<Collapse line="29" />
-			<Collapse line="55" />
-			<Collapse line="76" />
-			<Collapse line="107" />
-		</Folding>
 	</File>
 </CodeBlocks_layout_file>
